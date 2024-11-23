@@ -1,0 +1,12 @@
+{
+  "name": "blink-detector-ear-playground",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Compute the eye aspect ratio from six eye landmarks and count real blinks in a series, ignoring noise and long eye closures.",
+  "scripts": {
+    "test": "node --test",
+    "start": "python -m http.server 8000"
+  },
+  "license": "MIT"
+}
